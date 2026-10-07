@@ -10,6 +10,7 @@
 - [Why a small LLM says yes when the answer is no](why-a-small-llm-says-yes)
 - [Small LLMs and arithmetic in yes/no questions](small-llm-arithmetic-yes-no-questions)
 - [Our held-out benchmark said 0.855, new questions said 0.757](held-out-benchmark-too-optimistic)
+- [Does an LLM know when a fact is missing?](does-an-llm-know-when-a-fact-is-missing)
 
 **[Comparisons](comparisons)**
 - [jevos vs Jev vs Laya for yes/no decisions](jevos-vs-jev-vs-laya)
