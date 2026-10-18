@@ -14,4 +14,5 @@ The question is the program. The same text can get a reliable answer or a guess 
 - [Asking about intent: what does the writer want?](yes-no-questions-about-intent)
 - [Yes/no questions about long documents](yes-no-questions-about-long-documents)
 - [Using an English-only LLM with other languages](using-an-english-only-model-with-other-languages)
+- [Multi-class text classification with a choice question](multi-class-text-classification-with-a-choice-question)
 

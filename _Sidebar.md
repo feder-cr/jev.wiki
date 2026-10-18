@@ -5,12 +5,15 @@
 - [Zero-shot text classification with yes/no questions](zero-shot-text-classification-yes-no-questions)
 - [LLM policy decisions: put the rule in the question](llm-policy-decisions-put-the-rule-in-the-question)
 - [LLM as a judge on a CPU](llm-as-a-judge-on-a-cpu)
+- [What is a decision model in AI?](what-is-a-decision-model)
+- [AI decision making with probabilities and thresholds](ai-decision-making-with-probabilities)
 
 **[Measurements](measurements)**
 - [Why a small LLM says yes when the answer is no](why-a-small-llm-says-yes)
 - [Small LLMs and arithmetic in yes/no questions](small-llm-arithmetic-yes-no-questions)
 - [Our held-out benchmark said 0.855, new questions said 0.757](held-out-benchmark-too-optimistic)
 - [Does an LLM know when a fact is missing?](does-an-llm-know-when-a-fact-is-missing)
+- [Snake AI: a local model vs a cloud API](snake-ai-local-model-vs-cloud-api)
 
 **[Comparisons](comparisons)**
 - [jevos vs Jev vs Laya for yes/no decisions](jevos-vs-jev-vs-laya)
@@ -26,6 +29,8 @@
 - [Local vs hosted LLM decisions: latency, cost, privacy](local-vs-hosted-llm-decisions)
 - [A yes/no LLM vs a business rules engine](yes-no-llm-vs-business-rules-engine)
 - [LLM decisions vs keyword rules and regex](llm-decisions-vs-keyword-rules)
+- [An open-source alternative to Microsoft-Decision-1](open-source-alternative-to-microsoft-decision-1)
+- [Decision engine vs decision model](decision-engine-vs-decision-model)
 
 **[Speed](speed)**
 - [The fastest AI model for yes/no decisions](fastest-ai-model-for-yes-no-decisions)
@@ -40,6 +45,8 @@
 - [Measuring LLM latency: median, p90 and warm-up](measuring-llm-latency-median-and-p90)
 - [Q4_K_M vs Q8_0: speed and size for a small model](q4-k-m-vs-q8-0-speed-and-size)
 - [Throughput vs latency for a decision server](throughput-vs-latency-for-a-decision-server)
+- [OpenVINO for LLM inference on a CPU](openvino-for-llm-inference-on-a-cpu)
+- [INT8 weight quantization explained](int8-weight-quantization-explained)
 
 **[Probability and thresholds](probability-and-thresholds)**
 - [What P(yes) means, and what it does not](what-p-yes-means)
@@ -70,6 +77,7 @@
 - [Asking about intent: what does the writer want?](yes-no-questions-about-intent)
 - [Yes/no questions about long documents](yes-no-questions-about-long-documents)
 - [Using an English-only LLM with other languages](using-an-english-only-model-with-other-languages)
+- [Multi-class text classification with a choice question](multi-class-text-classification-with-a-choice-question)
 
 **[Use cases](use-cases)**
 - [Content moderation with a local LLM](content-moderation-with-a-local-llm)
@@ -92,6 +100,7 @@
 - [Contract clause detection with a local LLM](contract-clause-detection-with-a-local-llm)
 - [Refund request triage with a local LLM](refund-request-triage-with-a-local-llm)
 - [Detecting cancellation intent in customer messages](cancellation-intent-detection)
+- [Reranking search results with yes/no questions](reranking-with-yes-no-relevance-questions)
 
 **[Evaluation](evaluation)**
 - [RAG evaluation with yes/no questions](rag-evaluation-with-yes-no-questions)
@@ -152,4 +161,5 @@
 - [llama.cpp on Windows without compiling](llama-cpp-on-windows)
 - [Running llama.cpp CPU only](llama-cpp-cpu-only)
 - [Using llama.cpp prebuilt binaries instead of building](llama-cpp-prebuilt-binaries)
+- [Download a GGUF model from Hugging Face](download-a-gguf-model-from-hugging-face)
 
